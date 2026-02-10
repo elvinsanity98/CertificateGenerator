@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>RB Liloy Certificate Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="form">
+    <h2>Certificate Generator</h2>
+    <input id="name" placeholder="Participant Name">
+    <input id="date" type="date">
+    <input id="seminar" value="FINANCIAL LITERACY SEMINAR">
+    <input id="location" value="Head Office - Baybay, Liloy, Zamboanga del Norte">
+    <input id="speaker" value="MERGIN M. CARDIÑO">
+    <button onclick="generate()">Generate</button>
+    <button onclick="printCert()">Download PDF / Print</button>
+</div>
+
+<div id="cert" class="certificate">
+
+    <img src="logo.png" class="logo">
+
+   
+    <div class="presents">PRESENTS THIS</div>
+
+    <div class="title">CERTIFICATE OF PARTICIPATION</div>
+    <div class="to">TO</div>
+
+    <div id="certName" class="name">NAME HERE</div>
+    <div class="line"></div>
+
+    <div class="desc">
+        for participating the "<span id="certSeminar" style="font-weight:bold;"></span>" held at<br>
+<span id="certLocation" style="font-weight:bold;"></span>.
+
+    </div>
+
+    <div class="date">
+    Given this 
+    <span id="certDay" class="bold"></span> day of
+    <span id="certMonthYear" class="bold"></span>.
+</div>
+
+
+
+    <div class="speaker">
+    <div id="certSpeaker" class="speaker-name"></div>
+    <div class="sign-line"></div>
+    <div class="speaker-label">Speaker</div>
+</div>
+
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

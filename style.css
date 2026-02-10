@@ -1,0 +1,194 @@
+body{
+    font-family: 'Times New Roman', serif;
+    text-align:center;
+}
+
+.form{
+    margin:20px;
+}
+
+input{
+    padding:8px;
+    margin:4px;
+    width:260px;
+}
+
+button{
+    padding:10px 20px;
+    margin:5px;
+    cursor:pointer;
+}
+
+.certificate{
+    width:1123px;
+    height:794px;
+    margin:auto;
+    position:relative;
+    background:url('bg.png') no-repeat center;
+    background-size:cover;
+}
+
+/* LOGO */
+/* CENTERED BIG LOGO */
+.logo{
+    position:absolute;
+    top:15px;
+    left:50%;
+    transform:translateX(-50%);
+    width:800px;
+}
+
+/* HEADER */
+.bank{
+    position:absolute;
+    top:60px;
+    width:100%;
+    font-size:28px;
+    font-weight:bold;
+    color:#0b4fa3;
+    letter-spacing:1px;
+}
+
+.presents{
+    position:absolute;
+    top:100px;
+    width:100%;
+    font-size:16px;
+    font-weight:bold;
+}
+
+/* TITLE */
+.title{
+    position:absolute;
+    top:140px;
+    width:100%;
+    font-size:42px;
+    font-weight:bold;
+}
+
+.to{
+    position:absolute;
+    top:200px;
+    width:100%;
+    font-size:22px;
+    font-weight:bold;
+}
+
+/* NAME */
+.name{
+    position:absolute;
+    top:240px;
+    width:100%;
+    font-size:64px;
+    font-weight:900;
+    font-family: 'Arial Black', Arial, sans-serif;
+}
+
+
+.line{
+    position:absolute;
+    top:330px;
+    left:200px;
+    width:720px;
+    height:4px;
+    background:black;
+}
+
+/* DESCRIPTION */
+.desc{
+    position:absolute;
+    top:360px;
+    width:100%;
+    font-size:22px;
+}
+
+/* DATE */
+.date{
+    position:absolute;
+    top:450px;
+    width:100%;
+    font-size:22px;
+}
+
+/* SPEAKER */
+/* SPEAKER */
+.speaker{
+    position:absolute;
+    bottom:130px;
+    width:100%;
+    text-align:center;
+    font-size:22px;
+}
+
+.speaker-name{
+    font-weight:bold;
+    margin-bottom:8px;
+}
+
+.sign-line{
+    width:320px;
+    height:3px;
+    background:black;
+    margin:0 auto 8px;
+}
+
+.speaker-label{
+    font-size:20px;
+}
+
+.sign-line{
+    width:300px;
+    height:3px;
+    background:black;
+    margin:0 auto 10px;
+}
+/* ================= PRINT SETTINGS ================= */
+@media print {
+
+    body * {
+        visibility: hidden;
+    }
+
+    #cert, #cert * {
+        visibility: visible;
+    }
+
+    #cert {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 1123px;
+        height: 794px;
+    }
+
+    .form {
+        display: none;
+    }
+
+    body {
+        margin: 0;
+    }
+
+    /* FORCE BACKGROUND IMAGE TO PRINT */
+    .certificate {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+        background: url('bg.png') no-repeat center !important;
+        background-size: cover !important;
+    }
+
+    @page {
+        size: Letter landscape;
+        margin: 0;
+    }
+	
+}
+.bold{
+    font-weight: bold;
+}
+#certSeminar, #certLocation {
+    font-weight: bold;
+}
+
+
+
