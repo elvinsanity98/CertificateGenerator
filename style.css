@@ -20,13 +20,14 @@ button{
 }
 
 .certificate{
-    width:1123px;
-    height:794px;
+    width:1056px;
+    height:816px;
     margin:auto;
     position:relative;
-    background:url('bg.png') no-repeat center;
-    background-size:cover;
+    background:url('bg.png') no-repeat center center;
+    background-size:100% 100%;
 }
+
 
 /* LOGO */
 /* CENTERED BIG LOGO */
@@ -189,6 +190,7 @@ button{
 #certSeminar, #certLocation {
     font-weight: bold;
 }
+
 
 
 
